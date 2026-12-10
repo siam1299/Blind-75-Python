@@ -1,0 +1,112 @@
+<svg width="1200" height="220" viewBox="0 0 1200 220" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <defs>
+    <linearGradient id="ringGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#38BDF8" />
+      <stop offset="100%" stop-color="#10B981" />
+    </linearGradient>
+
+    <linearGradient id="cardBg" x1="0" y1="0" x2="0" y2="220" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#111722" />
+      <stop offset="100%" stop-color="#0B0F17" />
+    </linearGradient>
+
+    <style>
+      .ringAnim {
+        stroke-dasharray: 352;
+        stroke-dashoffset: 333.2;
+        animation: drawRing 1.4s cubic-bezier(0.22, 1, 0.36, 1) forwards;
+      }
+      @keyframes drawRing {
+        from { stroke-dashoffset: 352; }
+        to { stroke-dashoffset: 333.2; }
+      }
+      .barAnim {
+        transform-origin: 436px 0px;
+        animation: growBar 1.2s cubic-bezier(0.22, 1, 0.36, 1) forwards;
+      }
+      @keyframes growBar {
+        from { transform: scaleX(0); }
+        to { transform: scaleX(1); }
+      }
+    </style>
+  </defs>
+
+  
+  <rect x="0.75" y="0.75" width="386.5" height="218.5" rx="16" fill="url(#cardBg)" stroke="#21262D" stroke-width="1.5" />
+
+  
+  <circle cx="104" cy="110" r="56" stroke="#1E293B" stroke-width="9" />
+  
+  <circle class="ringAnim" cx="104" cy="110" r="56" stroke="url(#ringGrad)" stroke-width="9" stroke-linecap="round" transform="rotate(-90 104 110)" />
+
+  
+  <text x="104" y="114" text-anchor="middle" fill="#F8FAFC" font-family="-apple-system, BlinkMacSystemFont, &#39;Segoe UI&#39;, Helvetica, Arial, sans-serif" font-size="22" font-weight="700">5.3%</text>
+  <text x="104" y="132" text-anchor="middle" fill="#64748B" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="9.5" font-weight="600" letter-spacing="1.5">COMPLETE</text>
+
+  
+  <text x="192" y="66" fill="#64748B" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="11" font-weight="600" letter-spacing="1.5">PROBLEMS SOLVED</text>
+  <text x="192" y="114" font-family="-apple-system, BlinkMacSystemFont, &#39;Segoe UI&#39;, Helvetica, Arial, sans-serif">
+    <tspan fill="#F8FAFC" font-size="42" font-weight="800">04</tspan>
+    <tspan fill="#475569" font-size="22" font-weight="600"> / 75</tspan>
+  </text>
+  <text x="192" y="142" fill="#94A3B8" font-family="-apple-system, BlinkMacSystemFont, &#39;Segoe UI&#39;, Helvetica, Arial, sans-serif" font-size="13">71 remaining to master</text>
+
+  
+  <rect x="192" y="158" width="114" height="24" rx="12" fill="#10B981" fill-opacity="0.12" stroke="#10B981" stroke-opacity="0.35" stroke-width="1" />
+  <circle cx="206" cy="170" r="3" fill="#10B981" />
+  <text x="255" y="174" text-anchor="middle" fill="#34D399" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="10.5" font-weight="600">IN PROGRESS</text>
+
+  
+  <rect x="406.75" y="0.75" width="386.5" height="218.5" rx="16" fill="url(#cardBg)" stroke="#21262D" stroke-width="1.5" />
+  <text x="436" y="42" fill="#64748B" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="11" font-weight="600" letter-spacing="1.5">DIFFICULTY BREAKDOWN</text>
+
+  
+  <text x="436" y="80" fill="#E2E8F0" font-family="-apple-system, BlinkMacSystemFont, &#39;Segoe UI&#39;, Helvetica, Arial, sans-serif" font-size="13.5" font-weight="600">Easy</text>
+  <text x="764" y="80" text-anchor="end" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="12.5">
+    <tspan fill="#34D399" font-weight="700">4</tspan>
+    <tspan fill="#475569"> / 19</tspan>
+  </text>
+  <rect x="436" y="90" width="328" height="7" rx="3.5" fill="#1E293B" />
+  <rect class="barAnim" x="436" y="90" width="69" height="7" rx="3.5" fill="#10B981" />
+
+  
+  <text x="436" y="130" fill="#E2E8F0" font-family="-apple-system, BlinkMacSystemFont, &#39;Segoe UI&#39;, Helvetica, Arial, sans-serif" font-size="13.5" font-weight="600">Medium</text>
+  <text x="764" y="130" text-anchor="end" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="12.5">
+    <tspan fill="#FBBF24" font-weight="700">0</tspan>
+    <tspan fill="#475569"> / 49</tspan>
+  </text>
+  <rect x="436" y="140" width="328" height="7" rx="3.5" fill="#1E293B" />
+  <rect x="436" y="140" width="0" height="7" rx="3.5" fill="#F59E0B" />
+
+  
+  <text x="436" y="180" fill="#E2E8F0" font-family="-apple-system, BlinkMacSystemFont, &#39;Segoe UI&#39;, Helvetica, Arial, sans-serif" font-size="13.5" font-weight="600">Hard</text>
+  <text x="764" y="180" text-anchor="end" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="12.5">
+    <tspan fill="#FB7185" font-weight="700">0</tspan>
+    <tspan fill="#475569"> / 7</tspan>
+  </text>
+  <rect x="436" y="190" width="328" height="7" rx="3.5" fill="#1E293B" />
+  <rect x="436" y="190" width="0" height="7" rx="3.5" fill="#F43F5E" />
+
+  
+  <rect x="812.75" y="0.75" width="386.5" height="218.5" rx="16" fill="url(#cardBg)" stroke="#21262D" stroke-width="1.5" />
+  <text x="842" y="42" fill="#64748B" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="11" font-weight="600" letter-spacing="1.5">ENGINEERING METRICS</text>
+
+  
+  <text x="842" y="82" fill="#94A3B8" font-family="-apple-system, BlinkMacSystemFont, &#39;Segoe UI&#39;, Helvetica, Arial, sans-serif" font-size="13">Language</text>
+  <text x="1170" y="82" text-anchor="end" fill="#38BDF8" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="13" font-weight="600">Python 3.x</text>
+  <line x1="842" y1="96" x2="1170" y2="96" stroke="#1E293B" stroke-width="1" />
+
+  
+  <text x="842" y="122" fill="#94A3B8" font-family="-apple-system, BlinkMacSystemFont, &#39;Segoe UI&#39;, Helvetica, Arial, sans-serif" font-size="13">Completed Topic</text>
+  <text x="1170" y="122" text-anchor="end" fill="#34D399" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="13" font-weight="600">Stack (1/1)</text>
+  <line x1="842" y1="136" x2="1170" y2="136" stroke="#1E293B" stroke-width="1" />
+
+  
+  <text x="842" y="162" fill="#94A3B8" font-family="-apple-system, BlinkMacSystemFont, &#39;Segoe UI&#39;, Helvetica, Arial, sans-serif" font-size="13">Code Standard</text>
+  <text x="1170" y="162" text-anchor="end" fill="#818CF8" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="13" font-weight="600">Optimal Big-O</text>
+  <line x1="842" y1="176" x2="1170" y2="176" stroke="#1E293B" stroke-width="1" />
+
+  
+  <text x="842" y="198" fill="#94A3B8" font-family="-apple-system, BlinkMacSystemFont, &#39;Segoe UI&#39;, Helvetica, Arial, sans-serif" font-size="13">Next Milestone</text>
+  <text x="1170" y="198" text-anchor="end" fill="#F8FAFC" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="13" font-weight="600">10 / 75 Solved</text>
+</svg>
