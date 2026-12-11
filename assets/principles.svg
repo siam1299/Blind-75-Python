@@ -1,42 +1,95 @@
-<svg width="840" height="238" viewBox="0 0 840 238" fill="none" xmlns="http://www.w3.org/2000/svg">
+<svg width="840" height="240" viewBox="0 0 840 240" fill="none" xmlns="http://www.w3.org/2000/svg">
   <defs>
-    <linearGradient id="pCard" x1="0" y1="0" x2="0" y2="110" gradientUnits="userSpaceOnUse">
-      <stop offset="0%" stop-color="#171C2B" />
-      <stop offset="100%" stop-color="#121622" />
+    <clipPath id="pClip1"><rect x="0" y="0" width="412" height="112" rx="24" /></clipPath>
+    <clipPath id="pClip2"><rect x="428" y="0" width="412" height="112" rx="24" /></clipPath>
+    <clipPath id="pClip3"><rect x="0" y="128" width="412" height="112" rx="24" /></clipPath>
+    <clipPath id="pClip4"><rect x="428" y="128" width="412" height="112" rx="24" /></clipPath>
+
+    <linearGradient id="pSheen" x1="0" y1="0" x2="0" y2="56" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#FFFFFF" stop-opacity="0.09" />
+      <stop offset="100%" stop-color="#FFFFFF" stop-opacity="0" />
+    </linearGradient>
+    <linearGradient id="pSheen2" x1="0" y1="128" x2="0" y2="184" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#FFFFFF" stop-opacity="0.09" />
+      <stop offset="100%" stop-color="#FFFFFF" stop-opacity="0" />
+    </linearGradient>
+
+    <linearGradient id="pBg1" x1="0" y1="0" x2="412" y2="112" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#132139" /><stop offset="100%" stop-color="#111626" />
+    </linearGradient>
+    <linearGradient id="pBrd1" x1="0" y1="0" x2="412" y2="112" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#38BDF8" stop-opacity="0.52" /><stop offset="100%" stop-color="#FFFFFF" stop-opacity="0.12" />
+    </linearGradient>
+
+    <linearGradient id="pBg2" x1="428" y1="0" x2="840" y2="112" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#1E1838" /><stop offset="100%" stop-color="#121626" />
+    </linearGradient>
+    <linearGradient id="pBrd2" x1="428" y1="0" x2="840" y2="112" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#A78BFA" stop-opacity="0.52" /><stop offset="100%" stop-color="#FFFFFF" stop-opacity="0.12" />
+    </linearGradient>
+
+    <linearGradient id="pBg3" x1="0" y1="128" x2="412" y2="240" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#2B152F" /><stop offset="100%" stop-color="#121626" />
+    </linearGradient>
+    <linearGradient id="pBrd3" x1="0" y1="128" x2="412" y2="240" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#F43F9E" stop-opacity="0.52" /><stop offset="100%" stop-color="#FFFFFF" stop-opacity="0.12" />
+    </linearGradient>
+
+    <linearGradient id="pBg4" x1="428" y1="128" x2="840" y2="240" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#112726" /><stop offset="100%" stop-color="#121626" />
+    </linearGradient>
+    <linearGradient id="pBrd4" x1="428" y1="128" x2="840" y2="240" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#34D399" stop-opacity="0.52" /><stop offset="100%" stop-color="#FFFFFF" stop-opacity="0.12" />
     </linearGradient>
   </defs>
 
-  <!-- Card 1: Understand Before Coding -->
-  <rect x="1" y="1" width="410" height="110" rx="24" fill="url(#pCard)" stroke="#2A3248" stroke-width="1.5" />
-  <rect x="22" y="31" width="48" height="48" rx="15" fill="#10293E" stroke="#1E4C72" stroke-width="1.2" />
-  <circle cx="44" cy="53" r="8" stroke="#38BDF8" stroke-width="2.2" />
-  <line x1="50" y1="59" x2="56" y2="65" stroke="#38BDF8" stroke-width="2.2" stroke-linecap="round" />
-  <text x="86" y="48" fill="#FFFFFF" font-family="-apple-system, BlinkMacSystemFont, 'SF Pro Display', 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="16.5" font-weight="700">Understand Before Coding</text>
-  <text x="86" y="72" fill="#B6C0D6" font-family="-apple-system, BlinkMacSystemFont, 'SF Pro Text', 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="13.5">Map constraints, edge cases &amp; dry runs</text>
-  <text x="86" y="91" fill="#B6C0D6" font-family="-apple-system, BlinkMacSystemFont, 'SF Pro Text', 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="13.5">before touching the keyboard.</text>
+  <!-- Card 1 -->
+  <g clip-path="url(#pClip1)">
+    <rect x="0" y="0" width="412" height="112" fill="url(#pBg1)" />
+    <rect x="0" y="0" width="412" height="56" fill="url(#pSheen)" />
+    <rect x="22" y="32" width="48" height="48" rx="15" fill="#0F2D49" stroke="#38BDF8" stroke-opacity="0.5" stroke-width="1.2" />
+    <circle cx="44" cy="54" r="8" stroke="#38BDF8" stroke-width="2.2" />
+    <line x1="50" y1="60" x2="56" y2="66" stroke="#38BDF8" stroke-width="2.2" stroke-linecap="round" />
+    <text x="86" y="49" fill="#FFFFFF" font-family="-apple-system, BlinkMacSystemFont, 'SF Pro Display', 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="16.5" font-weight="700">Understand Before Coding</text>
+    <text x="86" y="73" fill="#CBD5E1" font-family="-apple-system, BlinkMacSystemFont, 'SF Pro Text', 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="13.5">Map constraints, edge cases &amp; dry runs</text>
+    <text x="86" y="92" fill="#CBD5E1" font-family="-apple-system, BlinkMacSystemFont, 'SF Pro Text', 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="13.5">before touching the keyboard.</text>
+  </g>
+  <rect x="0.85" y="0.85" width="410.3" height="110.3" rx="23.15" stroke="url(#pBrd1)" stroke-width="1.5" />
 
-  <!-- Card 2: Solve Independently First -->
-  <rect x="429" y="1" width="410" height="110" rx="24" fill="url(#pCard)" stroke="#2A3248" stroke-width="1.5" />
-  <rect x="450" y="31" width="48" height="48" rx="15" fill="#1F1A3B" stroke="#3E3473" stroke-width="1.2" />
-  <path d="M474 44 L478 52 L486 55 L478 58 L474 66 L470 58 L462 55 L470 52 Z" stroke="#A78BFA" stroke-width="2" stroke-linejoin="round" />
-  <text x="514" y="48" fill="#FFFFFF" font-family="-apple-system, BlinkMacSystemFont, 'SF Pro Display', 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="16.5" font-weight="700">Solve Independently First</text>
-  <text x="514" y="72" fill="#B6C0D6" font-family="-apple-system, BlinkMacSystemFont, 'SF Pro Text', 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="13.5">Build real problem-solving intuition</text>
-  <text x="514" y="91" fill="#B6C0D6" font-family="-apple-system, BlinkMacSystemFont, 'SF Pro Text', 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="13.5">instead of memorizing editorial tricks.</text>
+  <!-- Card 2 -->
+  <g clip-path="url(#pClip2)">
+    <rect x="428" y="0" width="412" height="112" fill="url(#pBg2)" />
+    <rect x="428" y="0" width="412" height="56" fill="url(#pSheen)" />
+    <rect x="450" y="32" width="48" height="48" rx="15" fill="#231B45" stroke="#A78BFA" stroke-opacity="0.5" stroke-width="1.2" />
+    <path d="M474 45 L478 53 L486 56 L478 59 L474 67 L470 59 L462 56 L470 53 Z" stroke="#A78BFA" stroke-width="2" stroke-linejoin="round" />
+    <text x="514" y="49" fill="#FFFFFF" font-family="-apple-system, BlinkMacSystemFont, 'SF Pro Display', 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="16.5" font-weight="700">Solve Independently First</text>
+    <text x="514" y="73" fill="#CBD5E1" font-family="-apple-system, BlinkMacSystemFont, 'SF Pro Text', 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="13.5">Build real problem-solving intuition</text>
+    <text x="514" y="92" fill="#CBD5E1" font-family="-apple-system, BlinkMacSystemFont, 'SF Pro Text', 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="13.5">instead of memorizing editorial tricks.</text>
+  </g>
+  <rect x="428.85" y="0.85" width="410.3" height="110.3" rx="23.15" stroke="url(#pBrd2)" stroke-width="1.5" />
 
-  <!-- Card 3: Own Every Trade-off -->
-  <rect x="1" y="127" width="410" height="110" rx="24" fill="url(#pCard)" stroke="#2A3248" stroke-width="1.5" />
-  <rect x="22" y="157" width="48" height="48" rx="15" fill="#33172C" stroke="#662C56" stroke-width="1.2" />
-  <path d="M36 187 L43 177 L49 182 L57 171" stroke="#F472B6" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" />
-  <circle cx="57" cy="171" r="2.5" fill="#F472B6" />
-  <text x="86" y="174" fill="#FFFFFF" font-family="-apple-system, BlinkMacSystemFont, 'SF Pro Display', 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="16.5" font-weight="700">Own Every Trade-off</text>
-  <text x="86" y="198" fill="#B6C0D6" font-family="-apple-system, BlinkMacSystemFont, 'SF Pro Text', 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="13.5">Analyze and document Time &amp; Space</text>
-  <text x="86" y="217" fill="#B6C0D6" font-family="-apple-system, BlinkMacSystemFont, 'SF Pro Text', 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="13.5">complexity for every solution committed.</text>
+  <!-- Card 3 -->
+  <g clip-path="url(#pClip3)">
+    <rect x="0" y="128" width="412" height="112" fill="url(#pBg3)" />
+    <rect x="0" y="128" width="412" height="56" fill="url(#pSheen2)" />
+    <rect x="22" y="160" width="48" height="48" rx="15" fill="#3B1733" stroke="#F43F9E" stroke-opacity="0.5" stroke-width="1.2" />
+    <path d="M36 190 L43 180 L49 185 L57 174" stroke="#F472B6" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" />
+    <circle cx="57" cy="174" r="2.5" fill="#F472B6" />
+    <text x="86" y="177" fill="#FFFFFF" font-family="-apple-system, BlinkMacSystemFont, 'SF Pro Display', 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="16.5" font-weight="700">Own Every Trade-off</text>
+    <text x="86" y="201" fill="#CBD5E1" font-family="-apple-system, BlinkMacSystemFont, 'SF Pro Text', 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="13.5">Analyze and document Time &amp; Space</text>
+    <text x="86" y="220" fill="#CBD5E1" font-family="-apple-system, BlinkMacSystemFont, 'SF Pro Text', 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="13.5">complexity for every solution committed.</text>
+  </g>
+  <rect x="0.85" y="128.85" width="410.3" height="110.3" rx="23.15" stroke="url(#pBrd3)" stroke-width="1.5" />
 
-  <!-- Card 4: Consistency Over Speed -->
-  <rect x="429" y="127" width="410" height="110" rx="24" fill="url(#pCard)" stroke="#2A3248" stroke-width="1.5" />
-  <rect x="450" y="157" width="48" height="48" rx="15" fill="#0F2D25" stroke="#1F5D4B" stroke-width="1.2" />
-  <path d="M465 181 L471 187 L484 174" stroke="#34D399" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" />
-  <text x="514" y="174" fill="#FFFFFF" font-family="-apple-system, BlinkMacSystemFont, 'SF Pro Display', 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="16.5" font-weight="700">Consistency Over Speed</text>
-  <text x="514" y="198" fill="#B6C0D6" font-family="-apple-system, BlinkMacSystemFont, 'SF Pro Text', 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="13.5">Show up daily and preserve clean,</text>
-  <text x="514" y="217" fill="#B6C0D6" font-family="-apple-system, BlinkMacSystemFont, 'SF Pro Text', 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="13.5">original progress over rushing a list.</text>
+  <!-- Card 4 -->
+  <g clip-path="url(#pClip4)">
+    <rect x="428" y="128" width="412" height="112" fill="url(#pBg4)" />
+    <rect x="428" y="128" width="412" height="56" fill="url(#pSheen2)" />
+    <rect x="450" y="160" width="48" height="48" rx="15" fill="#0E3028" stroke="#34D399" stroke-opacity="0.5" stroke-width="1.2" />
+    <path d="M465 184 L471 190 L484 177" stroke="#34D399" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" />
+    <text x="514" y="177" fill="#FFFFFF" font-family="-apple-system, BlinkMacSystemFont, 'SF Pro Display', 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="16.5" font-weight="700">Consistency Over Speed</text>
+    <text x="514" y="201" fill="#CBD5E1" font-family="-apple-system, BlinkMacSystemFont, 'SF Pro Text', 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="13.5">Show up daily and preserve clean,</text>
+    <text x="514" y="220" fill="#CBD5E1" font-family="-apple-system, BlinkMacSystemFont, 'SF Pro Text', 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="13.5">original progress over rushing a list.</text>
+  </g>
+  <rect x="428.85" y="128.85" width="410.3" height="110.3" rx="23.15" stroke="url(#pBrd4)" stroke-width="1.5" />
 </svg>

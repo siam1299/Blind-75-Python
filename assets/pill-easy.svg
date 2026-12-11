@@ -1,4 +1,20 @@
-<svg width="72" height="26" viewBox="0 0 72 26" fill="none" xmlns="http://www.w3.org/2000/svg">
-  <rect x="0.75" y="0.75" width="70.5" height="24.5" rx="12.25" fill="#0F2D25" stroke="#1F5D4B" stroke-width="1.2" />
-  <text x="36.0" y="17" text-anchor="middle" fill="#34D399" font-family="-apple-system, BlinkMacSystemFont, 'SF Pro Text', 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="12" font-weight="600">Easy</text>
+<svg width="82" height="26" viewBox="0 0 82 26" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <defs>
+    <clipPath id="stClip"><rect width="82" height="26" rx="13" /></clipPath>
+    <linearGradient id="stSheen" x1="0" y1="0" x2="0" y2="13" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#FFFFFF" stop-opacity="0.11" /><stop offset="100%" stop-color="#FFFFFF" stop-opacity="0" />
+    </linearGradient>
+    <style>
+      .stDot { animation: stP 2.5s ease-out infinite; transform-origin: 14px 13px; }
+      @keyframes stP { 0% { transform: scale(1); opacity: 0.85; } 100% { transform: scale(2.6); opacity: 0; } }
+    </style>
+  </defs>
+  <g clip-path="url(#stClip)">
+    <rect width="82" height="26" fill="#0E2E26" />
+    <rect width="82" height="13" fill="url(#stSheen)" />
+    <circle class="stDot" cx="14" cy="13" r="2.6" fill="#34D399" />
+    <circle cx="14" cy="13" r="2.6" fill="#34D399" />
+    <text x="47.5" y="17" text-anchor="middle" fill="#6EE7B7" font-family="-apple-system, BlinkMacSystemFont, 'SF Pro Text', 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="12" font-weight="600">Easy</text>
+  </g>
+  <rect x="0.75" y="0.75" width="80.5" height="24.5" rx="12.25" stroke="#34D399" stroke-opacity="0.48" stroke-width="1.2" />
 </svg>

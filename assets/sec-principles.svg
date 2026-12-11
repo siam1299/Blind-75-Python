@@ -1,0 +1,45 @@
+<svg width="840" height="44" viewBox="0 0 840 44" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <defs>
+    <clipPath id="sClip"><rect x="0" y="2" width="174" height="40" rx="20" /></clipPath>
+    <linearGradient id="sBg" x1="0" y1="2" x2="174" y2="42" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#2E2312" />
+      <stop offset="100%" stop-color="#14192B" />
+    </linearGradient>
+    <linearGradient id="sSheen" x1="0" y1="2" x2="0" y2="22" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#FFFFFF" stop-opacity="0.12" />
+      <stop offset="100%" stop-color="#FFFFFF" stop-opacity="0" />
+    </linearGradient>
+    <linearGradient id="sBrd" x1="0" y1="2" x2="174" y2="42" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#FBBF24" stop-opacity="0.65" />
+      <stop offset="100%" stop-color="#FFFFFF" stop-opacity="0.16" />
+    </linearGradient>
+    <linearGradient id="sLine" x1="192" y1="22" x2="840" y2="22" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#FBBF24" stop-opacity="0.55" />
+      <stop offset="45%" stop-color="#FFFFFF" stop-opacity="0.12" />
+      <stop offset="100%" stop-color="#FFFFFF" stop-opacity="0" />
+    </linearGradient>
+    <style>
+      .secRing {
+        animation: secPulse 2.3s ease-out infinite;
+        animation-delay: 1.2s;
+        transform-origin: 24px 22px;
+      }
+      @keyframes secPulse {
+        0% { transform: scale(1); opacity: 0.9; }
+        100% { transform: scale(3.0); opacity: 0; }
+      }
+    </style>
+  </defs>
+
+  <g clip-path="url(#sClip)">
+    <rect x="0" y="2" width="174" height="40" fill="url(#sBg)" />
+    <rect x="0" y="2" width="174" height="20" fill="url(#sSheen)" />
+    <circle class="secRing" cx="24" cy="22" r="4" fill="#FBBF24" />
+    <circle cx="24" cy="22" r="4" fill="#FBBF24" />
+    <text x="41" y="27.5" fill="#FFFFFF" font-family="-apple-system, BlinkMacSystemFont, 'SF Pro Display', 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="16.5" font-weight="700" letter-spacing="0.2">Principles</text>
+  </g>
+  <rect x="0.85" y="2.85" width="172.3" height="38.3" rx="19.15" stroke="url(#sBrd)" stroke-width="1.5" />
+
+  <!-- Subtle Colored Glass Hairline Extending Across -->
+  <rect x="192" y="21.25" width="648" height="1.5" rx="0.75" fill="url(#sLine)" />
+</svg>

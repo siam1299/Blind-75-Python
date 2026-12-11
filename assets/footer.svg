@@ -1,20 +1,36 @@
-<svg width="840" height="106" viewBox="0 0 840 106" fill="none" xmlns="http://www.w3.org/2000/svg">
+<svg width="840" height="108" viewBox="0 0 840 108" fill="none" xmlns="http://www.w3.org/2000/svg">
   <defs>
+    <clipPath id="fClip"><rect width="840" height="108" rx="26" /></clipPath>
+    <linearGradient id="fBg" x1="0" y1="0" x2="840" y2="108" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#131C33" />
+      <stop offset="50%" stop-color="#131628" />
+      <stop offset="100%" stop-color="#22142D" />
+    </linearGradient>
+    <linearGradient id="fSheen" x1="0" y1="0" x2="0" y2="54" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#FFFFFF" stop-opacity="0.09" /><stop offset="100%" stop-color="#FFFFFF" stop-opacity="0" />
+    </linearGradient>
+    <linearGradient id="fBrd" x1="0" y1="0" x2="840" y2="108" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#38BDF8" stop-opacity="0.45" />
+      <stop offset="50%" stop-color="#FFFFFF" stop-opacity="0.14" />
+      <stop offset="100%" stop-color="#F43F9E" stop-opacity="0.45" />
+    </linearGradient>
     <linearGradient id="fBeam" x1="0" y1="0" x2="1" y2="0">
       <stop offset="0%" stop-color="#38BDF8" stop-opacity="0" />
-      <stop offset="50%" stop-color="#38BDF8" stop-opacity="0.85" />
-      <stop offset="75%" stop-color="#F472B6" stop-opacity="0.85" />
-      <stop offset="100%" stop-color="#F472B6" stop-opacity="0" />
+      <stop offset="45%" stop-color="#38BDF8" stop-opacity="0.95" />
+      <stop offset="70%" stop-color="#F43F9E" stop-opacity="0.95" />
+      <stop offset="100%" stop-color="#FBBF24" stop-opacity="0" />
     </linearGradient>
-    <linearGradient id="fBg" x1="0" y1="0" x2="0" y2="106" gradientUnits="userSpaceOnUse">
-      <stop offset="0%" stop-color="#171C2B" />
-      <stop offset="100%" stop-color="#121622" />
-    </linearGradient>
+    <style>
+      .fSweep { animation: fMove 5.8s ease-in-out infinite; }
+      @keyframes fMove { 0% { transform: translateX(-280px); opacity: 0; } 25% { opacity: 1; } 75% { opacity: 1; } 100% { transform: translateX(840px); opacity: 0; } }
+    </style>
   </defs>
-
-  <rect x="1" y="1" width="838" height="104" rx="26" fill="url(#fBg)" stroke="#2A3248" stroke-width="1.5" />
-  <rect x="200" y="1" width="440" height="2" fill="url(#fBeam)" />
-
-  <text x="420" y="48" text-anchor="middle" fill="#FFFFFF" font-family="-apple-system, BlinkMacSystemFont, 'SF Pro Display', 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="19" font-weight="800" letter-spacing="4">75 PROBLEMS  ·  ONE STANDARD</text>
-  <text x="420" y="76" text-anchor="middle" fill="#94A3B8" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="12.5" font-weight="500" letter-spacing="2">CONSISTENCY COMPOUNDS FASTER THAN TALENT</text>
+  <g clip-path="url(#fClip)">
+    <rect width="840" height="108" fill="url(#fBg)" />
+    <rect width="840" height="54" fill="url(#fSheen)" />
+    <rect class="fSweep" x="0" y="0" width="280" height="2.2" fill="url(#fBeam)" />
+    <text x="420" y="49" text-anchor="middle" fill="#FFFFFF" font-family="-apple-system, BlinkMacSystemFont, 'SF Pro Display', 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="19" font-weight="800" letter-spacing="4">75 PROBLEMS  ·  ONE STANDARD</text>
+    <text x="420" y="77" text-anchor="middle" fill="#B6C4DC" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="12.5" font-weight="500" letter-spacing="2">CONSISTENCY COMPOUNDS FASTER THAN TALENT</text>
+  </g>
+  <rect x="0.85" y="0.85" width="838.3" height="106.3" rx="25.15" stroke="url(#fBrd)" stroke-width="1.5" />
 </svg>

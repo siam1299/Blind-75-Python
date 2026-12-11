@@ -1,42 +1,97 @@
-<svg width="840" height="166" viewBox="0 0 840 166" fill="none" xmlns="http://www.w3.org/2000/svg">
+<svg width="840" height="170" viewBox="0 0 840 170" fill="none" xmlns="http://www.w3.org/2000/svg">
   <defs>
-    <linearGradient id="wfCard" x1="0" y1="0" x2="0" y2="166" gradientUnits="userSpaceOnUse">
-      <stop offset="0%" stop-color="#171C2B" />
-      <stop offset="100%" stop-color="#121622" />
+    <linearGradient id="wfSheen" x1="0" y1="0" x2="0" y2="80" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#FFFFFF" stop-opacity="0.09" />
+      <stop offset="100%" stop-color="#FFFFFF" stop-opacity="0" />
     </linearGradient>
+    <style>
+      .arrowFlow { animation: aPulse 2.4s ease-in-out infinite; }
+      @keyframes aPulse { 0%, 100% { opacity: 0.35; } 50% { opacity: 1; } }
+      .wDot0 { animation: wP 2.5s ease-out infinite; animation-delay: 0s; transform-origin: 62px 37px; }
+      .wDot1 { animation: wP 2.5s ease-out infinite; animation-delay: 0.35s; transform-origin: 234px 37px; }
+      .wDot2 { animation: wP 2.5s ease-out infinite; animation-delay: 0.7s; transform-origin: 406px 37px; }
+      .wDot3 { animation: wP 2.5s ease-out infinite; animation-delay: 1.05s; transform-origin: 578px 37px; }
+      .wDot4 { animation: wP 2.5s ease-out infinite; animation-delay: 1.4s; transform-origin: 750px 37px; }
+      @keyframes wP { 0% { transform: scale(1); opacity: 0.9; } 100% { transform: scale(2.6); opacity: 0; } }
+    </style>
+    <clipPath id="wClip0"><rect x="0" y="0" width="152" height="170" rx="24" /></clipPath>
+    <linearGradient id="wBg0" x1="0" y1="0" x2="152" y2="170" gradientUnits="userSpaceOnUse"><stop offset="0%" stop-color="#131D34" /><stop offset="100%" stop-color="#111626" /></linearGradient>
+    <linearGradient id="wBrd0" x1="0" y1="0" x2="152" y2="170" gradientUnits="userSpaceOnUse"><stop offset="0%" stop-color="#38BDF8" stop-opacity="0.52" /><stop offset="100%" stop-color="#FFFFFF" stop-opacity="0.12" /></linearGradient>
+    <clipPath id="wClip1"><rect x="172" y="0" width="152" height="170" rx="24" /></clipPath>
+    <linearGradient id="wBg1" x1="172" y1="0" x2="324" y2="170" gradientUnits="userSpaceOnUse"><stop offset="0%" stop-color="#191732" /><stop offset="100%" stop-color="#111626" /></linearGradient>
+    <linearGradient id="wBrd1" x1="172" y1="0" x2="324" y2="170" gradientUnits="userSpaceOnUse"><stop offset="0%" stop-color="#A78BFA" stop-opacity="0.52" /><stop offset="100%" stop-color="#FFFFFF" stop-opacity="0.12" /></linearGradient>
+    <clipPath id="wClip2"><rect x="344" y="0" width="152" height="170" rx="24" /></clipPath>
+    <linearGradient id="wBg2" x1="344" y1="0" x2="496" y2="170" gradientUnits="userSpaceOnUse"><stop offset="0%" stop-color="#25142A" /><stop offset="100%" stop-color="#111626" /></linearGradient>
+    <linearGradient id="wBrd2" x1="344" y1="0" x2="496" y2="170" gradientUnits="userSpaceOnUse"><stop offset="0%" stop-color="#F43F9E" stop-opacity="0.52" /><stop offset="100%" stop-color="#FFFFFF" stop-opacity="0.12" /></linearGradient>
+    <clipPath id="wClip3"><rect x="516" y="0" width="152" height="170" rx="24" /></clipPath>
+    <linearGradient id="wBg3" x1="516" y1="0" x2="668" y2="170" gradientUnits="userSpaceOnUse"><stop offset="0%" stop-color="#122425" /><stop offset="100%" stop-color="#111626" /></linearGradient>
+    <linearGradient id="wBrd3" x1="516" y1="0" x2="668" y2="170" gradientUnits="userSpaceOnUse"><stop offset="0%" stop-color="#34D399" stop-opacity="0.52" /><stop offset="100%" stop-color="#FFFFFF" stop-opacity="0.12" /></linearGradient>
+    <clipPath id="wClip4"><rect x="688" y="0" width="152" height="170" rx="24" /></clipPath>
+    <linearGradient id="wBg4" x1="688" y1="0" x2="840" y2="170" gradientUnits="userSpaceOnUse"><stop offset="0%" stop-color="#241D17" /><stop offset="100%" stop-color="#111626" /></linearGradient>
+    <linearGradient id="wBrd4" x1="688" y1="0" x2="840" y2="170" gradientUnits="userSpaceOnUse"><stop offset="0%" stop-color="#FBBF24" stop-opacity="0.52" /><stop offset="100%" stop-color="#FFFFFF" stop-opacity="0.12" /></linearGradient>
   </defs>
-  <rect x="1" y="1" width="150" height="164" rx="24" fill="url(#wfCard)" stroke="#2A3248" stroke-width="1.5" />
-  <rect x="52" y="22" width="48" height="28" rx="14" fill="#10283E" stroke="#1F4F78" stroke-width="1.2" />
-  <text x="76" y="40.5" text-anchor="middle" fill="#38BDF8" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="13" font-weight="700">01</text>
-  <text x="76" y="86" text-anchor="middle" fill="#FFFFFF" font-family="-apple-system, BlinkMacSystemFont, 'SF Pro Display', 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="16.5" font-weight="700">Analyze</text>
-  <text x="76" y="114" text-anchor="middle" fill="#A3B0C8" font-family="-apple-system, BlinkMacSystemFont, 'SF Pro Text', 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="13">Constraints</text>
-  <text x="76" y="133" text-anchor="middle" fill="#A3B0C8" font-family="-apple-system, BlinkMacSystemFont, 'SF Pro Text', 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="13">&amp; edge cases</text>
-  <path d="M 157 77 L 164 83 L 157 89" stroke="#38BDF8" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" />
-  <rect x="173" y="1" width="150" height="164" rx="24" fill="url(#wfCard)" stroke="#2A3248" stroke-width="1.5" />
-  <rect x="224" y="22" width="48" height="28" rx="14" fill="#1F1A3B" stroke="#3E3473" stroke-width="1.2" />
-  <text x="248" y="40.5" text-anchor="middle" fill="#A78BFA" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="13" font-weight="700">02</text>
-  <text x="248" y="86" text-anchor="middle" fill="#FFFFFF" font-family="-apple-system, BlinkMacSystemFont, 'SF Pro Display', 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="16.5" font-weight="700">Brute Force</text>
-  <text x="248" y="114" text-anchor="middle" fill="#A3B0C8" font-family="-apple-system, BlinkMacSystemFont, 'SF Pro Text', 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="13">Baseline</text>
-  <text x="248" y="133" text-anchor="middle" fill="#A3B0C8" font-family="-apple-system, BlinkMacSystemFont, 'SF Pro Text', 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="13">working logic</text>
-  <path d="M 329 77 L 336 83 L 329 89" stroke="#A78BFA" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" />
-  <rect x="345" y="1" width="150" height="164" rx="24" fill="url(#wfCard)" stroke="#2A3248" stroke-width="1.5" />
-  <rect x="396" y="22" width="48" height="28" rx="14" fill="#33172C" stroke="#662C56" stroke-width="1.2" />
-  <text x="420" y="40.5" text-anchor="middle" fill="#F472B6" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="13" font-weight="700">03</text>
-  <text x="420" y="86" text-anchor="middle" fill="#FFFFFF" font-family="-apple-system, BlinkMacSystemFont, 'SF Pro Display', 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="16.5" font-weight="700">Optimize</text>
-  <text x="420" y="114" text-anchor="middle" fill="#A3B0C8" font-family="-apple-system, BlinkMacSystemFont, 'SF Pro Text', 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="13">Best pattern</text>
-  <text x="420" y="133" text-anchor="middle" fill="#A3B0C8" font-family="-apple-system, BlinkMacSystemFont, 'SF Pro Text', 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="13">&amp; Big-O</text>
-  <path d="M 501 77 L 508 83 L 501 89" stroke="#F472B6" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" />
-  <rect x="517" y="1" width="150" height="164" rx="24" fill="url(#wfCard)" stroke="#2A3248" stroke-width="1.5" />
-  <rect x="568" y="22" width="48" height="28" rx="14" fill="#0F2D25" stroke="#1F5D4B" stroke-width="1.2" />
-  <text x="592" y="40.5" text-anchor="middle" fill="#34D399" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="13" font-weight="700">04</text>
-  <text x="592" y="86" text-anchor="middle" fill="#FFFFFF" font-family="-apple-system, BlinkMacSystemFont, 'SF Pro Display', 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="16.5" font-weight="700">Implement</text>
-  <text x="592" y="114" text-anchor="middle" fill="#A3B0C8" font-family="-apple-system, BlinkMacSystemFont, 'SF Pro Text', 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="13">Clean &amp; sharp</text>
-  <text x="592" y="133" text-anchor="middle" fill="#A3B0C8" font-family="-apple-system, BlinkMacSystemFont, 'SF Pro Text', 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="13">Python code</text>
-  <path d="M 673 77 L 680 83 L 673 89" stroke="#34D399" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" />
-  <rect x="689" y="1" width="150" height="164" rx="24" fill="url(#wfCard)" stroke="#2A3248" stroke-width="1.5" />
-  <rect x="740" y="22" width="48" height="28" rx="14" fill="#302410" stroke="#634A1E" stroke-width="1.2" />
-  <text x="764" y="40.5" text-anchor="middle" fill="#FBBF24" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="13" font-weight="700">05</text>
-  <text x="764" y="86" text-anchor="middle" fill="#FFFFFF" font-family="-apple-system, BlinkMacSystemFont, 'SF Pro Display', 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="16.5" font-weight="700">Document</text>
-  <text x="764" y="114" text-anchor="middle" fill="#A3B0C8" font-family="-apple-system, BlinkMacSystemFont, 'SF Pro Text', 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="13">Complexity</text>
-  <text x="764" y="133" text-anchor="middle" fill="#A3B0C8" font-family="-apple-system, BlinkMacSystemFont, 'SF Pro Text', 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="13">&amp; git commit</text>
+  <g clip-path="url(#wClip0)">
+    <rect x="0" y="0" width="152" height="170" fill="url(#wBg0)" />
+    <rect x="0" y="0" width="152" height="75" fill="url(#wfSheen)" />
+    <rect x="46" y="23" width="60" height="28" rx="14" fill="#102740" stroke="#38BDF8" stroke-opacity="0.45" stroke-width="1.2" />
+    <circle class="wDot0" cx="62" cy="37" r="3.2" fill="#38BDF8" />
+    <circle cx="62" cy="37" r="3.2" fill="#38BDF8" />
+    <text x="84" y="41.5" text-anchor="middle" fill="#38BDF8" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="13" font-weight="700">01</text>
+    <text x="76" y="88" text-anchor="middle" fill="#FFFFFF" font-family="-apple-system, BlinkMacSystemFont, 'SF Pro Display', 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="16.5" font-weight="700">Analyze</text>
+    <text x="76" y="116" text-anchor="middle" fill="#B6C4DC" font-family="-apple-system, BlinkMacSystemFont, 'SF Pro Text', 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="13">Constraints</text>
+    <text x="76" y="135" text-anchor="middle" fill="#B6C4DC" font-family="-apple-system, BlinkMacSystemFont, 'SF Pro Text', 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="13">&amp; edge cases</text>
+  </g>
+  <rect x="0.85" y="0.85" width="150.3" height="168.3" rx="23.15" stroke="url(#wBrd0)" stroke-width="1.5" />
+  <path class="arrowFlow" style="animation-delay:0s" d="M 158 79 L 165 85 L 158 91" stroke="#38BDF8" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" />
+  <g clip-path="url(#wClip1)">
+    <rect x="172" y="0" width="152" height="170" fill="url(#wBg1)" />
+    <rect x="172" y="0" width="152" height="75" fill="url(#wfSheen)" />
+    <rect x="218" y="23" width="60" height="28" rx="14" fill="#211B40" stroke="#A78BFA" stroke-opacity="0.45" stroke-width="1.2" />
+    <circle class="wDot1" cx="234" cy="37" r="3.2" fill="#A78BFA" />
+    <circle cx="234" cy="37" r="3.2" fill="#A78BFA" />
+    <text x="256" y="41.5" text-anchor="middle" fill="#A78BFA" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="13" font-weight="700">02</text>
+    <text x="248" y="88" text-anchor="middle" fill="#FFFFFF" font-family="-apple-system, BlinkMacSystemFont, 'SF Pro Display', 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="16.5" font-weight="700">Brute Force</text>
+    <text x="248" y="116" text-anchor="middle" fill="#B6C4DC" font-family="-apple-system, BlinkMacSystemFont, 'SF Pro Text', 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="13">Baseline</text>
+    <text x="248" y="135" text-anchor="middle" fill="#B6C4DC" font-family="-apple-system, BlinkMacSystemFont, 'SF Pro Text', 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="13">working logic</text>
+  </g>
+  <rect x="172.85" y="0.85" width="150.3" height="168.3" rx="23.15" stroke="url(#wBrd1)" stroke-width="1.5" />
+  <path class="arrowFlow" style="animation-delay:0.35s" d="M 330 79 L 337 85 L 330 91" stroke="#A78BFA" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" />
+  <g clip-path="url(#wClip2)">
+    <rect x="344" y="0" width="152" height="170" fill="url(#wBg2)" />
+    <rect x="344" y="0" width="152" height="75" fill="url(#wfSheen)" />
+    <rect x="390" y="23" width="60" height="28" rx="14" fill="#34162F" stroke="#F43F9E" stroke-opacity="0.45" stroke-width="1.2" />
+    <circle class="wDot2" cx="406" cy="37" r="3.2" fill="#F43F9E" />
+    <circle cx="406" cy="37" r="3.2" fill="#F43F9E" />
+    <text x="428" y="41.5" text-anchor="middle" fill="#F43F9E" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="13" font-weight="700">03</text>
+    <text x="420" y="88" text-anchor="middle" fill="#FFFFFF" font-family="-apple-system, BlinkMacSystemFont, 'SF Pro Display', 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="16.5" font-weight="700">Optimize</text>
+    <text x="420" y="116" text-anchor="middle" fill="#B6C4DC" font-family="-apple-system, BlinkMacSystemFont, 'SF Pro Text', 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="13">Best pattern</text>
+    <text x="420" y="135" text-anchor="middle" fill="#B6C4DC" font-family="-apple-system, BlinkMacSystemFont, 'SF Pro Text', 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="13">&amp; Big-O</text>
+  </g>
+  <rect x="344.85" y="0.85" width="150.3" height="168.3" rx="23.15" stroke="url(#wBrd2)" stroke-width="1.5" />
+  <path class="arrowFlow" style="animation-delay:0.7s" d="M 502 79 L 509 85 L 502 91" stroke="#F43F9E" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" />
+  <g clip-path="url(#wClip3)">
+    <rect x="516" y="0" width="152" height="170" fill="url(#wBg3)" />
+    <rect x="516" y="0" width="152" height="75" fill="url(#wfSheen)" />
+    <rect x="562" y="23" width="60" height="28" rx="14" fill="#0E2E26" stroke="#34D399" stroke-opacity="0.45" stroke-width="1.2" />
+    <circle class="wDot3" cx="578" cy="37" r="3.2" fill="#34D399" />
+    <circle cx="578" cy="37" r="3.2" fill="#34D399" />
+    <text x="600" y="41.5" text-anchor="middle" fill="#34D399" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="13" font-weight="700">04</text>
+    <text x="592" y="88" text-anchor="middle" fill="#FFFFFF" font-family="-apple-system, BlinkMacSystemFont, 'SF Pro Display', 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="16.5" font-weight="700">Implement</text>
+    <text x="592" y="116" text-anchor="middle" fill="#B6C4DC" font-family="-apple-system, BlinkMacSystemFont, 'SF Pro Text', 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="13">Clean &amp; sharp</text>
+    <text x="592" y="135" text-anchor="middle" fill="#B6C4DC" font-family="-apple-system, BlinkMacSystemFont, 'SF Pro Text', 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="13">Python code</text>
+  </g>
+  <rect x="516.85" y="0.85" width="150.3" height="168.3" rx="23.15" stroke="url(#wBrd3)" stroke-width="1.5" />
+  <path class="arrowFlow" style="animation-delay:1.05s" d="M 674 79 L 681 85 L 674 91" stroke="#34D399" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" />
+  <g clip-path="url(#wClip4)">
+    <rect x="688" y="0" width="152" height="170" fill="url(#wBg4)" />
+    <rect x="688" y="0" width="152" height="75" fill="url(#wfSheen)" />
+    <rect x="734" y="23" width="60" height="28" rx="14" fill="#322411" stroke="#FBBF24" stroke-opacity="0.45" stroke-width="1.2" />
+    <circle class="wDot4" cx="750" cy="37" r="3.2" fill="#FBBF24" />
+    <circle cx="750" cy="37" r="3.2" fill="#FBBF24" />
+    <text x="772" y="41.5" text-anchor="middle" fill="#FBBF24" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="13" font-weight="700">05</text>
+    <text x="764" y="88" text-anchor="middle" fill="#FFFFFF" font-family="-apple-system, BlinkMacSystemFont, 'SF Pro Display', 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="16.5" font-weight="700">Document</text>
+    <text x="764" y="116" text-anchor="middle" fill="#B6C4DC" font-family="-apple-system, BlinkMacSystemFont, 'SF Pro Text', 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="13">Complexity</text>
+    <text x="764" y="135" text-anchor="middle" fill="#B6C4DC" font-family="-apple-system, BlinkMacSystemFont, 'SF Pro Text', 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="13">&amp; git commit</text>
+  </g>
+  <rect x="688.85" y="0.85" width="150.3" height="168.3" rx="23.15" stroke="url(#wBrd4)" stroke-width="1.5" />
 </svg>

@@ -1,6 +1,6 @@
 <a id="top"></a>
 
-<!-- ═══════════════════════ HERO COVER GIF + HEADER ═══════════════════════ -->
+<!-- ═══════════════════════ HERO COVER GIF + GLASS HEADER ═══════════════════════ -->
 <p align="center">
   <img src="./assets/mario.gif" width="100%" alt="Blind 75 Coding Session" />
 </p>
@@ -9,7 +9,7 @@
   <img src="./assets/hero-header.svg" width="100%" alt="Blind 75 Python Edition" />
 </p>
 
-<!-- ═══════════════════════ APPLE / PIXEL PILL DOCK ═══════════════════════ -->
+<!-- ═══════════════════════ ANIMATED GLASS PILL DOCK ═══════════════════════ -->
 <p align="center">
   <a href="#progress"><img src="./assets/nav-progress.svg" alt="Progress" /></a>&nbsp;
   <a href="#solved-problems"><img src="./assets/nav-solutions.svg" alt="Solutions" /></a>&nbsp;
@@ -20,14 +20,17 @@
 
 <br />
 
-<!-- ═══════════════════════ OVERVIEW BENTO CARDS ═══════════════════════ -->
+<!-- ═══════════════════════ OVERVIEW GLASS BENTO ═══════════════════════ -->
 <p align="center">
   <img src="./assets/overview.svg" width="100%" alt="Project Overview & Core Rule" />
 </p>
 
 <br />
 
-## Progress
+<a id="progress"></a>
+<p align="left">
+  <img src="./assets/sec-progress.svg" width="100%" alt="Progress" />
+</p>
 
 <p align="center">
   <img src="./assets/dashboard.svg" width="100%" alt="Blind 75 Progress Dashboard" />
@@ -35,7 +38,10 @@
 
 <br />
 
-## Solved Problems
+<a id="solved-problems"></a>
+<p align="left">
+  <img src="./assets/sec-solutions.svg" width="100%" alt="Solved Problems" />
+</p>
 
 | # | Problem | Difficulty | Pattern | Time | Space | Solution |
 |:---:|:---|:---:|:---|:---:|:---:|:---:|
@@ -46,7 +52,10 @@
 
 <br />
 
-## Topic Roadmap
+<a id="topic-roadmap"></a>
+<p align="left">
+  <img src="./assets/sec-roadmap.svg" width="100%" alt="Topic Roadmap" />
+</p>
 
 | Category | Core Concepts | Progress | Status |
 |:---|:---|:---:|:---:|
@@ -63,7 +72,10 @@
 
 <br />
 
-## Workflow
+<a id="workflow"></a>
+<p align="left">
+  <img src="./assets/sec-workflow.svg" width="100%" alt="Workflow" />
+</p>
 
 <p align="center">
   <img src="./assets/workflow.svg" width="100%" alt="Problem Solving Workflow" />
@@ -105,7 +117,10 @@ Blind-75-Python/
 
 <br />
 
-## Principles
+<a id="principles"></a>
+<p align="left">
+  <img src="./assets/sec-principles.svg" width="100%" alt="Principles" />
+</p>
 
 <p align="center">
   <img src="./assets/principles.svg" width="100%" alt="Core Principles" />

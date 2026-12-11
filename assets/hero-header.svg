@@ -1,76 +1,104 @@
-<svg width="840" height="188" viewBox="0 0 840 188" fill="none" xmlns="http://www.w3.org/2000/svg">
+<svg width="840" height="192" viewBox="0 0 840 192" fill="none" xmlns="http://www.w3.org/2000/svg">
   <defs>
     <clipPath id="hClip">
-      <rect width="840" height="188" rx="28" />
+      <rect width="840" height="192" rx="28" />
     </clipPath>
-    <radialGradient id="glowL" cx="18%" cy="0%" r="60%">
-      <stop offset="0%" stop-color="#38BDF8" stop-opacity="0.24" />
-      <stop offset="100%" stop-color="#121622" stop-opacity="0" />
+    <linearGradient id="glassBase" x1="0" y1="0" x2="840" y2="192" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#131A2E" />
+      <stop offset="50%" stop-color="#111629" />
+      <stop offset="100%" stop-color="#1A142B" />
+    </linearGradient>
+    <linearGradient id="glassSheen" x1="0" y1="0" x2="0" y2="120" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#FFFFFF" stop-opacity="0.09" />
+      <stop offset="100%" stop-color="#FFFFFF" stop-opacity="0" />
+    </linearGradient>
+    <linearGradient id="glassBorder" x1="0" y1="0" x2="840" y2="192" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#38BDF8" stop-opacity="0.45" />
+      <stop offset="50%" stop-color="#FFFFFF" stop-opacity="0.16" />
+      <stop offset="100%" stop-color="#F43F9E" stop-opacity="0.45" />
+    </linearGradient>
+    <radialGradient id="glowCyan" cx="16%" cy="10%" r="55%">
+      <stop offset="0%" stop-color="#38BDF8" stop-opacity="0.28" />
+      <stop offset="100%" stop-color="#111629" stop-opacity="0" />
     </radialGradient>
-    <radialGradient id="glowR" cx="84%" cy="10%" r="58%">
-      <stop offset="0%" stop-color="#F472B6" stop-opacity="0.22" />
-      <stop offset="100%" stop-color="#121622" stop-opacity="0" />
+    <radialGradient id="glowPink" cx="84%" cy="14%" r="55%">
+      <stop offset="0%" stop-color="#F43F9E" stop-opacity="0.26" />
+      <stop offset="100%" stop-color="#111629" stop-opacity="0" />
+    </radialGradient>
+    <radialGradient id="glowGold" cx="50%" cy="100%" r="48%">
+      <stop offset="0%" stop-color="#FBBF24" stop-opacity="0.14" />
+      <stop offset="100%" stop-color="#111629" stop-opacity="0" />
     </radialGradient>
     <linearGradient id="titleGrad" x1="250" y1="55" x2="590" y2="120" gradientUnits="userSpaceOnUse">
       <stop offset="0%" stop-color="#FFFFFF" />
-      <stop offset="55%" stop-color="#E0F2FE" />
+      <stop offset="52%" stop-color="#BAE6FD" />
       <stop offset="100%" stop-color="#F9A8D4" />
     </linearGradient>
     <linearGradient id="beam" x1="0" y1="0" x2="1" y2="0">
       <stop offset="0%" stop-color="#38BDF8" stop-opacity="0" />
-      <stop offset="50%" stop-color="#38BDF8" stop-opacity="0.95" />
-      <stop offset="100%" stop-color="#F472B6" stop-opacity="0" />
+      <stop offset="40%" stop-color="#38BDF8" stop-opacity="0.95" />
+      <stop offset="70%" stop-color="#F43F9E" stop-opacity="0.95" />
+      <stop offset="100%" stop-color="#FBBF24" stop-opacity="0" />
     </linearGradient>
     <style>
-      .sweep { animation: moveBeam 5s ease-in-out infinite; }
+      .sweep { animation: moveBeam 5.2s cubic-bezier(0.4, 0, 0.2, 1) infinite; }
       .ring { animation: pulse 2.2s ease-out infinite; transform-origin: 318px 36px; }
       .blink { animation: cur 1.1s steps(1) infinite; }
+      .ambient { animation: breathe 6s ease-in-out infinite alternate; }
       @keyframes moveBeam {
         0% { transform: translateX(-280px); opacity: 0; }
-        25% { opacity: 1; }
-        75% { opacity: 1; }
+        20% { opacity: 1; }
+        80% { opacity: 1; }
         100% { transform: translateX(840px); opacity: 0; }
       }
       @keyframes pulse {
         0% { transform: scale(1); opacity: 0.9; }
-        100% { transform: scale(2.8); opacity: 0; }
+        100% { transform: scale(2.9); opacity: 0; }
       }
       @keyframes cur {
         0%, 49% { opacity: 1; }
         50%, 100% { opacity: 0; }
       }
+      @keyframes breathe {
+        0% { opacity: 0.72; }
+        100% { opacity: 1; }
+      }
     </style>
   </defs>
 
   <g clip-path="url(#hClip)">
-    <rect width="840" height="188" fill="#121622" />
-    <rect width="840" height="188" fill="url(#glowL)" />
-    <rect width="840" height="188" fill="url(#glowR)" />
-    <rect class="sweep" x="0" y="0" width="260" height="2.5" fill="url(#beam)" />
+    <rect width="840" height="192" fill="url(#glassBase)" />
+    <g class="ambient">
+      <rect width="840" height="192" fill="url(#glowCyan)" />
+      <rect width="840" height="192" fill="url(#glowPink)" />
+      <rect width="840" height="192" fill="url(#glowGold)" />
+    </g>
+    <rect width="840" height="96" fill="url(#glassSheen)" />
+    <rect class="sweep" x="0" y="0" width="280" height="2.5" fill="url(#beam)" />
 
     <!-- Top Status Pill -->
-    <rect x="298" y="22" width="244" height="28" rx="14" fill="#1A2033" stroke="#2D3652" stroke-width="1.2" />
+    <rect x="298" y="22" width="244" height="28" rx="14" fill="#182036" fill-opacity="0.82" stroke="#3B4970" stroke-width="1.2" />
     <circle class="ring" cx="318" cy="36" r="4" fill="#34D399" />
-    <circle cx="318" cy="36" r="4" fill="#34D399" />
-    <text x="429" y="40.5" text-anchor="middle" fill="#E2E8F0" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="12" font-weight="600" letter-spacing="1.8">PYTHON 3 · BLIND 75</text>
+    <circle cx="318" cy="36" r="3.8" fill="#34D399" />
+    <text x="429" y="40.5" text-anchor="middle" fill="#F1F5F9" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="12" font-weight="600" letter-spacing="1.8">PYTHON 3 · BLIND 75</text>
 
     <!-- Display Title -->
-    <text x="420" y="106" text-anchor="middle" fill="url(#titleGrad)" font-family="-apple-system, BlinkMacSystemFont, 'SF Pro Display', 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="54" font-weight="800" letter-spacing="6">BLIND 75</text>
+    <text x="420" y="108" text-anchor="middle" fill="url(#titleGrad)" font-family="-apple-system, BlinkMacSystemFont, 'SF Pro Display', 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="54" font-weight="800" letter-spacing="6">BLIND 75</text>
 
     <!-- Subtitle -->
-    <text x="420" y="135" text-anchor="middle" fill="#B6C0D6" font-family="-apple-system, BlinkMacSystemFont, 'SF Pro Text', 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="15" font-weight="500">Data Structures, Algorithms &amp; Optimal Python Solutions</text>
+    <text x="420" y="137" text-anchor="middle" fill="#CBD5E1" font-family="-apple-system, BlinkMacSystemFont, 'SF Pro Text', 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="15" font-weight="500">Data Structures, Algorithms &amp; Optimal Python Solutions</text>
 
-    <!-- Clean Command Pill -->
-    <rect x="210" y="149" width="420" height="26" rx="13" fill="#0C0F18" stroke="#232A3E" stroke-width="1" />
-    <text x="420" y="166" text-anchor="middle" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="12.5">
+    <!-- Glass Command Pill -->
+    <rect x="210" y="151" width="420" height="26" rx="13" fill="#0B0F1C" fill-opacity="0.78" stroke="#2D3856" stroke-width="1" />
+    <text x="420" y="168" text-anchor="middle" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="12.5">
       <tspan fill="#38BDF8">$</tspan>
-      <tspan fill="#CBD5E1"> python solve.py </tspan>
+      <tspan fill="#E2E8F0"> python solve.py </tspan>
       <tspan fill="#F472B6">--big-o</tspan>
-      <tspan fill="#64748B">=optimal </tspan>
+      <tspan fill="#94A3B8">=optimal </tspan>
       <tspan fill="#34D399">--daily </tspan>
-      <tspan class="blink" fill="#38BDF8">█</tspan>
+      <tspan class="blink" fill="#FBBF24">█</tspan>
     </text>
   </g>
 
-  <rect x="1" y="1" width="838" height="186" rx="27" stroke="#2A3248" stroke-width="1.5" />
+  <rect x="1" y="1" width="838" height="190" rx="27" stroke="url(#glassBorder)" stroke-width="1.5" />
 </svg>

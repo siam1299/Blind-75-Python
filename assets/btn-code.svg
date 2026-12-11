@@ -1,4 +1,23 @@
-<svg width="106" height="28" viewBox="0 0 106 28" fill="none" xmlns="http://www.w3.org/2000/svg">
-  <rect x="0.75" y="0.75" width="104.5" height="26.5" rx="13.25" fill="#13253B" stroke="#28527D" stroke-width="1.2" />
-  <text x="53" y="18" text-anchor="middle" fill="#7DD3FC" font-family="-apple-system, BlinkMacSystemFont, 'SF Pro Text', 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="12.5" font-weight="600">Python ↗</text>
+<svg width="108" height="28" viewBox="0 0 108 28" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <defs>
+    <clipPath id="cClip"><rect width="108" height="28" rx="14" /></clipPath>
+    <linearGradient id="cBg" x1="0" y1="0" x2="108" y2="28" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#112C4A" /><stop offset="100%" stop-color="#141C31" />
+    </linearGradient>
+    <linearGradient id="cSheen" x1="0" y1="0" x2="0" y2="14" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#FFFFFF" stop-opacity="0.12" /><stop offset="100%" stop-color="#FFFFFF" stop-opacity="0" />
+    </linearGradient>
+    <style>
+      .cDot { animation: cp 2.4s ease-out infinite; transform-origin: 16px 14px; }
+      @keyframes cp { 0% { transform: scale(1); opacity: 0.9; } 100% { transform: scale(2.7); opacity: 0; } }
+    </style>
+  </defs>
+  <g clip-path="url(#cClip)">
+    <rect width="108" height="28" fill="url(#cBg)" />
+    <rect width="108" height="14" fill="url(#cSheen)" />
+    <circle class="cDot" cx="16" cy="14" r="2.8" fill="#38BDF8" />
+    <circle cx="16" cy="14" r="2.8" fill="#38BDF8" />
+    <text x="61" y="18" text-anchor="middle" fill="#BAE6FD" font-family="-apple-system, BlinkMacSystemFont, 'SF Pro Text', 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="12.5" font-weight="600">Python ↗</text>
+  </g>
+  <rect x="0.75" y="0.75" width="106.5" height="26.5" rx="13.25" stroke="#38BDF8" stroke-opacity="0.52" stroke-width="1.2" />
 </svg>

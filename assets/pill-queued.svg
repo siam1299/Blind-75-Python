@@ -1,4 +1,16 @@
-<svg width="82" height="26" viewBox="0 0 82 26" fill="none" xmlns="http://www.w3.org/2000/svg">
-  <rect x="0.75" y="0.75" width="80.5" height="24.5" rx="12.25" fill="#1A1F2E" stroke="#31394F" stroke-width="1.2" />
-  <text x="41.0" y="17" text-anchor="middle" fill="#94A3B8" font-family="-apple-system, BlinkMacSystemFont, 'SF Pro Text', 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="12" font-weight="600">Queued</text>
+<svg width="86" height="26" viewBox="0 0 86 26" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <defs>
+    <clipPath id="stClip"><rect width="86" height="26" rx="13" /></clipPath>
+    <linearGradient id="stSheen" x1="0" y1="0" x2="0" y2="13" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#FFFFFF" stop-opacity="0.11" /><stop offset="100%" stop-color="#FFFFFF" stop-opacity="0" />
+    </linearGradient>
+  </defs>
+  <g clip-path="url(#stClip)">
+    <rect width="86" height="26" fill="#1B2032" />
+    <rect width="86" height="13" fill="url(#stSheen)" />
+    
+    <circle cx="14" cy="13" r="2.6" fill="#64748B" />
+    <text x="49.5" y="17" text-anchor="middle" fill="#94A3B8" font-family="-apple-system, BlinkMacSystemFont, 'SF Pro Text', 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="12" font-weight="600">Queued</text>
+  </g>
+  <rect x="0.75" y="0.75" width="84.5" height="24.5" rx="12.25" stroke="#64748B" stroke-opacity="0.48" stroke-width="1.2" />
 </svg>
