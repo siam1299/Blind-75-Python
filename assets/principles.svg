@@ -1,0 +1,42 @@
+<svg width="840" height="238" viewBox="0 0 840 238" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <defs>
+    <linearGradient id="pCard" x1="0" y1="0" x2="0" y2="110" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#171C2B" />
+      <stop offset="100%" stop-color="#121622" />
+    </linearGradient>
+  </defs>
+
+  <!-- Card 1: Understand Before Coding -->
+  <rect x="1" y="1" width="410" height="110" rx="24" fill="url(#pCard)" stroke="#2A3248" stroke-width="1.5" />
+  <rect x="22" y="31" width="48" height="48" rx="15" fill="#10293E" stroke="#1E4C72" stroke-width="1.2" />
+  <circle cx="44" cy="53" r="8" stroke="#38BDF8" stroke-width="2.2" />
+  <line x1="50" y1="59" x2="56" y2="65" stroke="#38BDF8" stroke-width="2.2" stroke-linecap="round" />
+  <text x="86" y="48" fill="#FFFFFF" font-family="-apple-system, BlinkMacSystemFont, 'SF Pro Display', 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="16.5" font-weight="700">Understand Before Coding</text>
+  <text x="86" y="72" fill="#B6C0D6" font-family="-apple-system, BlinkMacSystemFont, 'SF Pro Text', 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="13.5">Map constraints, edge cases &amp; dry runs</text>
+  <text x="86" y="91" fill="#B6C0D6" font-family="-apple-system, BlinkMacSystemFont, 'SF Pro Text', 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="13.5">before touching the keyboard.</text>
+
+  <!-- Card 2: Solve Independently First -->
+  <rect x="429" y="1" width="410" height="110" rx="24" fill="url(#pCard)" stroke="#2A3248" stroke-width="1.5" />
+  <rect x="450" y="31" width="48" height="48" rx="15" fill="#1F1A3B" stroke="#3E3473" stroke-width="1.2" />
+  <path d="M474 44 L478 52 L486 55 L478 58 L474 66 L470 58 L462 55 L470 52 Z" stroke="#A78BFA" stroke-width="2" stroke-linejoin="round" />
+  <text x="514" y="48" fill="#FFFFFF" font-family="-apple-system, BlinkMacSystemFont, 'SF Pro Display', 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="16.5" font-weight="700">Solve Independently First</text>
+  <text x="514" y="72" fill="#B6C0D6" font-family="-apple-system, BlinkMacSystemFont, 'SF Pro Text', 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="13.5">Build real problem-solving intuition</text>
+  <text x="514" y="91" fill="#B6C0D6" font-family="-apple-system, BlinkMacSystemFont, 'SF Pro Text', 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="13.5">instead of memorizing editorial tricks.</text>
+
+  <!-- Card 3: Own Every Trade-off -->
+  <rect x="1" y="127" width="410" height="110" rx="24" fill="url(#pCard)" stroke="#2A3248" stroke-width="1.5" />
+  <rect x="22" y="157" width="48" height="48" rx="15" fill="#33172C" stroke="#662C56" stroke-width="1.2" />
+  <path d="M36 187 L43 177 L49 182 L57 171" stroke="#F472B6" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" />
+  <circle cx="57" cy="171" r="2.5" fill="#F472B6" />
+  <text x="86" y="174" fill="#FFFFFF" font-family="-apple-system, BlinkMacSystemFont, 'SF Pro Display', 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="16.5" font-weight="700">Own Every Trade-off</text>
+  <text x="86" y="198" fill="#B6C0D6" font-family="-apple-system, BlinkMacSystemFont, 'SF Pro Text', 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="13.5">Analyze and document Time &amp; Space</text>
+  <text x="86" y="217" fill="#B6C0D6" font-family="-apple-system, BlinkMacSystemFont, 'SF Pro Text', 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="13.5">complexity for every solution committed.</text>
+
+  <!-- Card 4: Consistency Over Speed -->
+  <rect x="429" y="127" width="410" height="110" rx="24" fill="url(#pCard)" stroke="#2A3248" stroke-width="1.5" />
+  <rect x="450" y="157" width="48" height="48" rx="15" fill="#0F2D25" stroke="#1F5D4B" stroke-width="1.2" />
+  <path d="M465 181 L471 187 L484 174" stroke="#34D399" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" />
+  <text x="514" y="174" fill="#FFFFFF" font-family="-apple-system, BlinkMacSystemFont, 'SF Pro Display', 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="16.5" font-weight="700">Consistency Over Speed</text>
+  <text x="514" y="198" fill="#B6C0D6" font-family="-apple-system, BlinkMacSystemFont, 'SF Pro Text', 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="13.5">Show up daily and preserve clean,</text>
+  <text x="514" y="217" fill="#B6C0D6" font-family="-apple-system, BlinkMacSystemFont, 'SF Pro Text', 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="13.5">original progress over rushing a list.</text>
+</svg>
