@@ -13,7 +13,7 @@
     <style>
       .prDot {
         animation: prPulse 2.4s ease-out infinite;
-        animation-delay: 1.20s;
+        animation-delay: 1.05s;
         transform-origin: 15.5px 14px;
       }
       @keyframes prPulse {

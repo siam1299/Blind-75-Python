@@ -53,12 +53,12 @@
     <style>
       .ringArc {
         stroke-dasharray: 414.7;
-        stroke-dashoffset: 392.6;
+        stroke-dashoffset: 387.0;
         animation: drawArc 1.4s cubic-bezier(0.22, 1, 0.36, 1) forwards;
       }
       @keyframes drawArc {
         from { stroke-dashoffset: 414.7; }
-        to { stroke-dashoffset: 392.6; }
+        to { stroke-dashoffset: 387.0; }
       }
       .easyBar {
         transform-origin: 449px 0px;
@@ -79,7 +79,6 @@
     </style>
   </defs>
 
-  <!-- LEFT HERO PROGRESS GLASS CARD -->
   <g clip-path="url(#dClipL)">
     <rect x="0" y="0" width="406" height="298" fill="url(#dBgL)" />
     <rect x="0" y="0" width="406" height="298" fill="url(#dGlowL1)" />
@@ -91,27 +90,25 @@
     <circle cx="116" cy="154" r="66" stroke="#232D47" stroke-width="13" />
     <circle class="ringArc" cx="116" cy="154" r="66" stroke="url(#ringColor)" stroke-width="13" stroke-linecap="round" transform="rotate(-90 116 154)" />
 
-    <text x="116" y="158" text-anchor="middle" fill="#FFFFFF" font-family="-apple-system, BlinkMacSystemFont, 'SF Pro Display', 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="26" font-weight="800">5.3%</text>
+    <text x="116" y="158" text-anchor="middle" fill="#FFFFFF" font-family="-apple-system, BlinkMacSystemFont, 'SF Pro Display', 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="26" font-weight="800">6.7%</text>
     <text x="116" y="179" text-anchor="middle" fill="#94A3C2" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="11" font-weight="700" letter-spacing="1.4">DONE</text>
 
     <text x="210" y="136" font-family="-apple-system, BlinkMacSystemFont, 'SF Pro Display', 'Segoe UI', Roboto, Helvetica, Arial, sans-serif">
-      <tspan fill="#FFFFFF" font-size="54" font-weight="800">04</tspan>
+      <tspan fill="#FFFFFF" font-size="54" font-weight="800">05</tspan>
       <tspan fill="#7584A4" font-size="24" font-weight="700"> / 75</tspan>
     </text>
-    <text x="212" y="168" fill="#CBD5E1" font-family="-apple-system, BlinkMacSystemFont, 'SF Pro Text', 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="15" font-weight="500">71 problems left</text>
+    <text x="212" y="168" fill="#CBD5E1" font-family="-apple-system, BlinkMacSystemFont, 'SF Pro Text', 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="15" font-weight="500">70 problems left</text>
 
-    <!-- Live Pulsing Status Pill -->
     <rect x="210" y="186" width="144" height="32" rx="16" fill="#0F2E26" fill-opacity="0.9" stroke="#226854" stroke-width="1.2" />
     <circle class="liveDot" cx="228" cy="202" r="4" fill="#34D399" />
     <circle cx="228" cy="202" r="4" fill="#34D399" />
     <text x="290" y="206.5" text-anchor="middle" fill="#6EE7B7" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="12" font-weight="700" letter-spacing="1">IN PROGRESS</text>
 
     <rect x="28" y="258" width="350" height="8" rx="4" fill="#232D47" />
-    <rect x="28" y="258" width="28" height="8" rx="4" fill="url(#stripGrad)" />
+    <rect x="28" y="258" width="23" height="8" rx="4" fill="url(#stripGrad)" />
   </g>
   <rect x="0.85" y="0.85" width="404.3" height="296.3" rx="27.15" stroke="url(#dBrdL)" stroke-width="1.5" />
 
-  <!-- RIGHT TOP CARD: DIFFICULTY BREAKDOWN -->
   <g clip-path="url(#dClipRT)">
     <rect x="420" y="0" width="420" height="198" fill="url(#dBgRT)" />
     <rect x="420" y="0" width="420" height="198" fill="url(#dGlowRT)" />
@@ -121,11 +118,11 @@
 
     <text x="449" y="70" fill="#F8FAFC" font-family="-apple-system, BlinkMacSystemFont, 'SF Pro Text', 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="15.5" font-weight="600">Easy</text>
     <text x="811" y="70" text-anchor="end" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="14.5">
-      <tspan fill="#34D399" font-weight="700">4</tspan>
+      <tspan fill="#34D399" font-weight="700">5</tspan>
       <tspan fill="#7584A4"> / 19</tspan>
     </text>
     <rect x="449" y="80" width="362" height="10" rx="5" fill="#232D47" />
-    <rect class="easyBar" x="449" y="80" width="76" height="10" rx="5" fill="#34D399" />
+    <rect class="easyBar" x="449" y="80" width="95" height="10" rx="5" fill="#34D399" />
 
     <text x="449" y="118" fill="#F8FAFC" font-family="-apple-system, BlinkMacSystemFont, 'SF Pro Text', 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="15.5" font-weight="600">Medium</text>
     <text x="811" y="118" text-anchor="end" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="14.5">
@@ -133,6 +130,7 @@
       <tspan fill="#7584A4"> / 49</tspan>
     </text>
     <rect x="449" y="128" width="362" height="10" rx="5" fill="#232D47" />
+    <rect x="449" y="128" width="0" height="10" rx="5" fill="#FBBF24" />
 
     <text x="449" y="166" fill="#F8FAFC" font-family="-apple-system, BlinkMacSystemFont, 'SF Pro Text', 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="15.5" font-weight="600">Hard</text>
     <text x="811" y="166" text-anchor="end" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="14.5">
@@ -140,15 +138,15 @@
       <tspan fill="#7584A4"> / 7</tspan>
     </text>
     <rect x="449" y="176" width="362" height="10" rx="5" fill="#232D47" />
+    <rect x="449" y="176" width="0" height="10" rx="5" fill="#FB7185" />
   </g>
   <rect x="420.85" y="0.85" width="418.3" height="196.3" rx="27.15" stroke="url(#dBrdRT)" stroke-width="1.5" />
 
-  <!-- RIGHT BOTTOM PIXEL GLASS TILES -->
   <g clip-path="url(#dClipBL)">
     <rect x="420" y="212" width="203" height="86" fill="#18203D" />
     <rect x="420" y="212" width="203" height="42" fill="url(#dSheen)" />
-    <text x="444" y="243" fill="#93C5FD" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="11.5" font-weight="700" letter-spacing="1.4">COMPLETED TOPIC</text>
-    <text x="444" y="275" fill="#FFFFFF" font-family="-apple-system, BlinkMacSystemFont, 'SF Pro Display', 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="20" font-weight="700">Stack · 1/1</text>
+    <text x="444" y="243" fill="#93C5FD" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="11.5" font-weight="700" letter-spacing="1.4">TOPIC PROGRESS</text>
+    <text x="444" y="275" fill="#FFFFFF" font-family="-apple-system, BlinkMacSystemFont, 'SF Pro Display', 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="20" font-weight="700">Stack (1/1)</text>
   </g>
   <rect x="420.85" y="212.85" width="201.3" height="84.3" rx="23.15" stroke="#38BDF8" stroke-opacity="0.45" stroke-width="1.5" />
 
