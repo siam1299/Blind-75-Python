@@ -45,10 +45,12 @@
 
 | # | Problem | Difficulty | Pattern | Time | Space | Solution |
 |:---:|:---|:---:|:---|:---:|:---:|:---:|
+<!-- SOLVED_TABLE_START -->
 | `0001` | [![Two Sum](./assets/problems/0001-two-sum.svg)](https://leetcode.com/problems/two-sum/) | ![Easy](./assets/pill-easy.svg) | Arrays & Hashing | `O(n)` | `O(n)` | [![Python](./assets/btn-code.svg)](Arrays/0001-two-sum.py) |
 | `0020` | [![Valid Parentheses](./assets/problems/0020-valid-parentheses.svg)](https://leetcode.com/problems/valid-parentheses/) | ![Easy](./assets/pill-easy.svg) | Stack | `O(n)` | `O(n)` | [![Python](./assets/btn-code.svg)](Stack/0020-valid-parentheses.py) |
 | `0021` | [![Merge Two Sorted Lists](./assets/problems/0021-merge-two-sorted-lists.svg)](https://leetcode.com/problems/merge-two-sorted-lists/) | ![Easy](./assets/pill-easy.svg) | Linked List | `O(n+m)` | `O(1)` | [![Python](./assets/btn-code.svg)](Linked-List/0021-merge-two-sorted-lists.py) |
 | `0070` | [![Climbing Stairs](./assets/problems/0070-climbing-stairs.svg)](https://leetcode.com/problems/climbing-stairs/) | ![Easy](./assets/pill-easy.svg) | Dynamic Programming | `O(n)` | `O(1)` | [![Python](./assets/btn-code.svg)](Dynamic-Programming/0070-climbing-stairs.py) |
+<!-- SOLVED_TABLE_END -->
 
 <br />
 
@@ -59,6 +61,7 @@
 
 | Category | Core Concepts | Progress | Status |
 |:---|:---|:---:|:---:|
+<!-- ROADMAP_TABLE_START -->
 | **Arrays & Hashing** | Hash maps, frequency tables, prefix products | `1 / 8` | ![Active](./assets/pill-active.svg) |
 | **Two Pointers & Sliding Window** | Pointer convergence, variable window bounds | `0 / 7` | ![Queued](./assets/pill-queued.svg) |
 | **Stack** | LIFO matching, monotonic structures | `1 / 1` | ![Complete](./assets/pill-complete.svg) |
@@ -69,6 +72,7 @@
 | **Dynamic Programming** | Memoization, tabulation, state compression | `1 / 12` | ![Active](./assets/pill-active.svg) |
 | **Heap, Backtracking & Greedy** | Priority queues, decision trees, local optima | `0 / 5` | ![Queued](./assets/pill-queued.svg) |
 | **Intervals, Math & Bitwise** | Overlap merging, matrix rotation, bit tricks | `0 / 13` | ![Queued](./assets/pill-queued.svg) |
+<!-- ROADMAP_TABLE_END -->
 
 <br />
 
