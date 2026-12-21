@@ -42,10 +42,9 @@
 <p align="left">
   <img src="./assets/sec-solutions.svg" width="100%" alt="Solved Problems" />
 </p>
-
+<!-- SOLVED_TABLE_START -->
 | # | Problem | Difficulty | Pattern | Time | Space | Solution |
 |:---:|:---|:---:|:---|:---:|:---:|:---:|
-<!-- SOLVED_TABLE_START -->
 | `0001` | [![Two Sum](./assets/problems/0001-two-sum.svg)](https://leetcode.com/problems/two-sum/) | ![Easy](./assets/pill-easy.svg) | Arrays & Hashing | `O(n)` | `O(n)` | [![Python](./assets/btn-code.svg)](Arrays/0001-two-sum.py) |
 | `0020` | [![Valid Parentheses](./assets/problems/0020-valid-parentheses.svg)](https://leetcode.com/problems/valid-parentheses/) | ![Easy](./assets/pill-easy.svg) | Stack | `O(n)` | `O(n)` | [![Python](./assets/btn-code.svg)](Stack/0020-valid-parentheses.py) |
 | `0021` | [![Merge Two Sorted Lists](./assets/problems/0021-merge-two-sorted-lists.svg)](https://leetcode.com/problems/merge-two-sorted-lists/) | ![Easy](./assets/pill-easy.svg) | Linked List | `O(n + m)` | `O(1)` | [![Python](./assets/btn-code.svg)](Linked-List/0021-merge-two-sorted-lists.py) |
@@ -59,10 +58,9 @@
 <p align="left">
   <img src="./assets/sec-roadmap.svg" width="100%" alt="Topic Roadmap" />
 </p>
-
+<!-- ROADMAP_TABLE_START -->
 | Category | Core Concepts | Progress | Status |
 |:---|:---|:---:|:---:|
-<!-- ROADMAP_TABLE_START -->
 | **Arrays & Hashing** | Hash maps, frequency tables, prefix products | `1 / 8` | ![Active](./assets/pill-active.svg) |
 | **Two Pointers** | Left/right pointer convergence | `0 / 3` | ![Queued](./assets/pill-queued.svg) |
 | **Sliding Window** | Dynamic & fixed window bounds | `0 / 4` | ![Queued](./assets/pill-queued.svg) |
