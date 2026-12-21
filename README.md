@@ -42,7 +42,9 @@
 <p align="left">
   <img src="./assets/sec-solutions.svg" width="100%" alt="Solved Problems" />
 </p>
+
 <!-- SOLVED_TABLE_START -->
+
 | # | Problem | Difficulty | Pattern | Time | Space | Solution |
 |:---:|:---|:---:|:---|:---:|:---:|:---:|
 | `0001` | [![Two Sum](./assets/problems/0001-two-sum.svg)](https://leetcode.com/problems/two-sum/) | ![Easy](./assets/pill-easy.svg) | Arrays & Hashing | `O(n)` | `O(n)` | [![Python](./assets/btn-code.svg)](Arrays/0001-two-sum.py) |
@@ -50,6 +52,7 @@
 | `0021` | [![Merge Two Sorted Lists](./assets/problems/0021-merge-two-sorted-lists.svg)](https://leetcode.com/problems/merge-two-sorted-lists/) | ![Easy](./assets/pill-easy.svg) | Linked List | `O(n + m)` | `O(1)` | [![Python](./assets/btn-code.svg)](Linked-List/0021-merge-two-sorted-lists.py) |
 | `0070` | [![Climbing Stairs](./assets/problems/0070-climbing-stairs.svg)](https://leetcode.com/problems/climbing-stairs/) | ![Easy](./assets/pill-easy.svg) | Dynamic Programming | `O(n)` | `O(n)` | [![Python](./assets/btn-code.svg)](Dynamic-Programming/0070-climbing-stairs.py) |
 | `0100` | [![Same Tree](./assets/problems/0100-same-tree.svg)](https://leetcode.com/problems/same-tree/) | ![Easy](./assets/pill-easy.svg) | Trees & Tries | `O(n)` | `O(h)` | [![Python](./assets/btn-code.svg)](Trees/0100-same-tree.py) |
+
 <!-- SOLVED_TABLE_END -->
 
 <br />
@@ -58,7 +61,9 @@
 <p align="left">
   <img src="./assets/sec-roadmap.svg" width="100%" alt="Topic Roadmap" />
 </p>
+
 <!-- ROADMAP_TABLE_START -->
+
 | Category | Core Concepts | Progress | Status |
 |:---|:---|:---:|:---:|
 | **Arrays & Hashing** | Hash maps, frequency tables, prefix products | `1 / 8` | ![Active](./assets/pill-active.svg) |
@@ -76,6 +81,7 @@
 | **Intervals** | Overlap merging, scheduling | `0 / 5` | ![Queued](./assets/pill-queued.svg) |
 | **Math & Geometry** | Matrix rotation, number theory | `0 / 2` | ![Queued](./assets/pill-queued.svg) |
 | **Bit Manipulation** | XOR tricks, bit masks | `0 / 6` | ![Queued](./assets/pill-queued.svg) |
+
 <!-- ROADMAP_TABLE_END -->
 
 <br />
@@ -107,7 +113,8 @@ Blind-75-Python/
 │       ├── 0001-two-sum.svg
 │       ├── 0020-valid-parentheses.svg
 │       ├── 0021-merge-two-sorted-lists.svg
-│       └── 0070-climbing-stairs.svg
+│       ├── 0070-climbing-stairs.svg
+│       └── 0100-same-tree.svg
 ├── Arrays/
 │   └── 0001-two-sum.py
 ├── Stack/
@@ -116,30 +123,6 @@ Blind-75-Python/
 │   └── 0021-merge-two-sorted-lists.py
 ├── Dynamic-Programming/
 │   └── 0070-climbing-stairs.py
+├── Trees/
+│   └── 0100-same-tree.py
 └── README.md
-```
-
-<sub>Naming convention: <code>&lt;4-digit-id&gt;-&lt;problem-slug&gt;.py</code></sub>
-
-</details>
-
-<br />
-
-<a id="principles"></a>
-<p align="left">
-  <img src="./assets/sec-principles.svg" width="100%" alt="Principles" />
-</p>
-
-<p align="center">
-  <img src="./assets/principles.svg" width="100%" alt="Core Principles" />
-</p>
-
-<br />
-
-<p align="center">
-  <a href="#top"><img src="./assets/btn-top.svg" alt="Back to Top" /></a>
-</p>
-
-<p align="center">
-  <img src="./assets/footer.svg" width="100%" alt="Blind 75 Footer" />
-</p>
