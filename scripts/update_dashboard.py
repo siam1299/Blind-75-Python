@@ -387,6 +387,10 @@ def update_readme(solutions: list[dict[str, str]]) -> None:
     with open("README.md", "r", encoding="utf-8") as f:
         readme = f.read()
 
+    solved_header = (
+        "| # | Problem | Difficulty | Pattern | Time | Space | Solution |\n"
+        "|:---:|:---|:---:|:---|:---:|:---:|:---:|"
+    )
     rows = []
     for s in solutions:
         diff_pill = f"./assets/pill-{s['difficulty'].lower()}.svg"
@@ -397,7 +401,7 @@ def update_readme(solutions: list[dict[str, str]]) -> None:
             f"![{s['difficulty']}]({diff_pill}) | {s['topic_label']} | "
             f"`{s['time']}` | `{s['space']}` | [![Python](./assets/btn-code.svg)]({s['path']}) |"
         )
-    solved_table = "\n".join(rows)
+    solved_table = solved_header + "\n" + "\n".join(rows)
 
     solved_pattern = re.compile(
         r"(<!-- SOLVED_TABLE_START -->\n).*?(\n<!-- SOLVED_TABLE_END -->)",
@@ -410,6 +414,10 @@ def update_readme(solutions: list[dict[str, str]]) -> None:
     for s in solutions:
         topic_counts[s["topic_dir"]] = topic_counts.get(s["topic_dir"], 0) + 1
 
+    roadmap_header = (
+        "| Category | Core Concepts | Progress | Status |\n"
+        "|:---|:---|:---:|:---:|"
+    )
     roadmap_rows = [
         ("Arrays", "Hash maps, frequency tables, prefix products"),
         ("Two-Pointers", "Left/right pointer convergence"),
@@ -444,12 +452,13 @@ def update_readme(solutions: list[dict[str, str]]) -> None:
             status_alt = "Queued"
         r_lines.append(f"| **{label}** | {desc} | `{done} / {total}` | ![{status_alt}]({pill}) |")
 
+    roadmap_table = roadmap_header + "\n" + "\n".join(r_lines)
     roadmap_pattern = re.compile(
         r"(<!-- ROADMAP_TABLE_START -->\n).*?(\n<!-- ROADMAP_TABLE_END -->)",
         re.DOTALL,
     )
     if roadmap_pattern.search(readme):
-        readme = roadmap_pattern.sub(rf"\g<1>{chr(10).join(r_lines)}\g<2>", readme)
+        readme = roadmap_pattern.sub(rf"\g<1>{roadmap_table}\g<2>", readme)
 
     with open("README.md", "w", encoding="utf-8") as f:
         f.write(readme)
