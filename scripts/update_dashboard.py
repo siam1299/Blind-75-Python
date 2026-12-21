@@ -404,11 +404,14 @@ def update_readme(solutions: list[dict[str, str]]) -> None:
     solved_table = solved_header + "\n" + "\n".join(rows)
 
     solved_pattern = re.compile(
-        r"(<!-- SOLVED_TABLE_START -->\n).*?(\n<!-- SOLVED_TABLE_END -->)",
+        r"(<!-- SOLVED_TABLE_START -->)\s*.*?\s*(<!-- SOLVED_TABLE_END -->)",
         re.DOTALL,
     )
     if solved_pattern.search(readme):
-        readme = solved_pattern.sub(rf"\g<1>{solved_table}\g<2>", readme)
+        readme = solved_pattern.sub(
+            lambda m: f"{m.group(1)}\n\n{solved_table}\n\n{m.group(2)}",
+            readme,
+        )
 
     topic_counts: dict[str, int] = {}
     for s in solutions:
@@ -454,11 +457,14 @@ def update_readme(solutions: list[dict[str, str]]) -> None:
 
     roadmap_table = roadmap_header + "\n" + "\n".join(r_lines)
     roadmap_pattern = re.compile(
-        r"(<!-- ROADMAP_TABLE_START -->\n).*?(\n<!-- ROADMAP_TABLE_END -->)",
+        r"(<!-- ROADMAP_TABLE_START -->)\s*.*?\s*(<!-- ROADMAP_TABLE_END -->)",
         re.DOTALL,
     )
     if roadmap_pattern.search(readme):
-        readme = roadmap_pattern.sub(rf"\g<1>{roadmap_table}\g<2>", readme)
+        readme = roadmap_pattern.sub(
+            lambda m: f"{m.group(1)}\n\n{roadmap_table}\n\n{m.group(2)}",
+            readme,
+        )
 
     with open("README.md", "w", encoding="utf-8") as f:
         f.write(readme)
