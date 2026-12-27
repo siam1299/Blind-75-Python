@@ -126,3 +126,29 @@ Blind-75-Python/
 ├── Trees/
 │   └── 0100-same-tree.py
 └── README.md
+```
+
+<sub>Naming convention: <code>&lt;4-digit-id&gt;-&lt;problem-slug&gt;.py</code></sub>
+
+</details>
+
+<br />
+
+<a id="principles"></a>
+<p align="left">
+  <img src="./assets/sec-principles.svg" width="100%" alt="Principles" />
+</p>
+
+<p align="center">
+  <img src="./assets/principles.svg" width="100%" alt="Core Principles" />
+</p>
+
+<br />
+
+<p align="center">
+  <a href="#top"><img src="./assets/btn-top.svg" alt="Back to Top" /></a>
+</p>
+
+<p align="center">
+  <img src="./assets/footer.svg" width="100%" alt="Blind 75 Footer" />
+</p>
